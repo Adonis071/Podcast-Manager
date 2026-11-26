@@ -92,7 +92,7 @@ URL base local: `http://localhost:3333`
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/Adonis071/Podcast-Manager.git](https://github.com/Adonis071/Podcast-Manager-.git)
+   git clone [https://github.com/Adonis071/Podcast-Manager.git](https://github.com/Adonis071/Podcast-Manager.git)
    cd Podcast-Manager
    ```
 
